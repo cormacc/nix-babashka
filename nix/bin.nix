@@ -19,6 +19,9 @@ let
     }
     .${stdenv.hostPlatform.system};
   hasFfi = stdenv.hostPlatform.isLinux && stdenv.hostPlatform.isx86_64;
+  # Every Linux asset, the "-static" aarch64 one included, requests an FHS
+  # loader under /lib or /lib64, which NixOS does not provide.
+  needsPatchelf = stdenv.hostPlatform.isLinux;
 in
 stdenv.mkDerivation {
   inherit pname version;
@@ -28,7 +31,7 @@ stdenv.mkDerivation {
     hash = pin.hashes.${stdenv.hostPlatform.system};
   };
 
-  nativeBuildInputs = lib.optionals hasFfi [ autoPatchelfHook ];
+  nativeBuildInputs = lib.optionals needsPatchelf [ autoPatchelfHook ];
   buildInputs = lib.optionals hasFfi [ stdenv.cc.cc.lib ];
 
   dontBuild = true;

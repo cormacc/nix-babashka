@@ -66,9 +66,11 @@ update automatically every 6 hours — trigger `bump.yml` manually
 ## Platform / libffi caveat
 
 Upstream ships a `babashka.ffi`-capable (libffi-linked) binary only for
-`x86_64-linux` and both macOS platforms. `aarch64-linux` has only the static
-musl build, which upstream builds without libffi, so `babashka.ffi` is
-unavailable there.
+`x86_64-linux` and both macOS platforms. `aarch64-linux` has only the
+`-static` asset, which upstream builds without libffi, so `babashka.ffi` is
+unavailable there. Despite its name, that asset links glibc dynamically and
+requests `/lib/ld-linux-aarch64.so.1`, so the flake patches its interpreter
+with `autoPatchelfHook`, as it does for `x86_64-linux`.
 
 ## LLM-use disclosure
 
