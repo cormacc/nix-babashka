@@ -10,12 +10,12 @@
   },
   "snapshot" : {
     "hashes" : {
-      "aarch64-darwin" : "sha256-QtG75k2OxUzRjkKDDbleq5IXP0kRj5TOw8CwbU1MNJw=",
-      "aarch64-linux" : "sha256-wv+ld9/gz+kdHJ2BfvN+ZAD8z6ITS4zUOE+t+PPDgw4=",
-      "x86_64-darwin" : "sha256-Tu2WR1pB4lkNh+vl/Ep7VO/yN7PERjKOmWukZVk1st4=",
-      "x86_64-linux" : "sha256-OkYHVnPxYszpygqlzmKL1Umw6ZKiV/M8wxBHtu0OykE="
+      "aarch64-darwin" : "sha256-yT1+cjrAZuHh/7k2FpP1rFTeHQHSxWmI/DhU63SNwKw=",
+      "aarch64-linux" : "sha256-QHnSihdebGQEiVN+sV/7+jIoJj6b0/kr/JUDaZuXCVY=",
+      "x86_64-darwin" : "sha256-VEu5kMC8GIlU18DwF7Ldnw/jJCMtByCm+lmr049yRNE=",
+      "x86_64-linux" : "sha256-kls6S0OxCrKmP+NaLHmdhMcK2A4lHzYMJYsiSo8D7yw="
     },
-    "updated" : "2026-12-10",
+    "updated" : "2026-12-12",
     "version" : "1.13.232-SNAPSHOT"
   }
 }
