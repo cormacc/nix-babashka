@@ -31,7 +31,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          nix run nixpkgs#babashka -- script/bump.clj | tee /tmp/bump-summary.txt
+          # Our own prebuilt bb: nixpkgs#babashka follows the runner's registry,
+          # which can select an uncached build that fails to compile.
+          nix run .#babashka -- script/bump.clj | tee /tmp/bump-summary.txt
 
       # Single step so an early `exit 0` (no pin change) or a failed gate
       # build (set -e) both skip the commit below without touching main.
