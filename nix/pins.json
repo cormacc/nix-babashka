@@ -12,7 +12,7 @@
     "hashes" : {
       "aarch64-darwin" : "sha256-PQEuGLUL0EsZ1Q+1Brxq3MSHdpycniEHiUCHLTO7HZQ=",
       "aarch64-linux" : "sha256-P2GGqXOwSYuHRwNnar3f1aEgIBsqo47zODZX7KvWgJY=",
-      "x86_64-darwin" : "sha256-wiLnh2CtFagj7BUDiUXP8OhfZjjNu8HVzBqo4oXm8RI=",
+      "x86_64-darwin" : "sha256-fhVYaRyc94a4qandjI/M3U8c6yNvmWHSouG9yKx7vXA=",
       "x86_64-linux" : "sha256-eZYmQ0Ce+3E++oScvjsgS4q2jDBYP8Oe/xButIupyNQ="
     },
     "updated" : "2026-12-30",
